@@ -52,7 +52,6 @@ function App() {
     handleSubmit,
     control,
     reset,
-    setValue,
     formState: { errors, isSubmitting },
   } = useForm<EmployeeFormData>({
     defaultValues: initialValues,
